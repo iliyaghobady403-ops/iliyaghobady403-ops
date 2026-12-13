@@ -13,13 +13,16 @@
 
 Hi 👋 — this is the home of **Abzarino Security Labs**. We build small, sharp, **open-source security tools** that run anywhere Python runs, need no extra packages, never send your code anywhere, and plug straight into **GitHub Code Scanning** via SARIF.
 
-## 🚀 Flagship tools
+## 🚀 Open-source tools
 
 | Tool | What it does | Highlights |
 |---|---|---|
-| 🧠 **[mcp-warden](https://github.com/iliyaghobady403-ops/mcp-warden)** | Security auditor for **MCP servers, AI-agent skills and tool schemas** | Tool-poisoning & prompt-injection detection, Unicode tag-character smuggling decoder, leaked API keys, unpinned `npx`/`uvx`, Docker-socket mounts, SSRF endpoints · GitHub Action |
-| 🔐 **[repo-sentinel](https://github.com/iliyaghobady403-ops/repo-sentinel)** | Scanner for **leaked secrets, git history, GitHub Actions & Dockerfiles** | 55 secret detectors + entropy, `--staged` pre-commit & `--history` modes, pwn-request / script-injection checks, Dockerfile hardening, baselines, HTML & SARIF |
-| 🏅 **[secgrade](https://github.com/iliyaghobady403-ops/secgrade)** | **A+ → F** security grade for your **website or API** | Security headers, CSP quality, cookies, CORS reflection, TLS expiry, SPF/DMARC/CAA, copy-paste fixes for Nginx, Cloudflare, Express & Next.js, `--min-score` CI gate |
+| 🧠 **[mcp-warden](https://github.com/iliyaghobady403-ops/mcp-warden)** | Security auditor for **MCP servers, AI-agent skills and tool schemas** | Tool-poisoning & prompt-injection detection, Unicode tag-character smuggling decoder, leaked API keys, unpinned `npx`/`uvx`, Docker-socket mounts · GitHub Action |
+| 🔐 **[repo-sentinel](https://github.com/iliyaghobady403-ops/repo-sentinel)** | Scanner for **leaked secrets, git history, GitHub Actions & Dockerfiles** | 55 secret detectors + entropy, `--staged` & `--history` modes, pwn-request / script-injection checks, Dockerfile hardening, HTML & SARIF |
+| 🏅 **[secgrade](https://github.com/iliyaghobady403-ops/secgrade)** | **A+ → F** security grade for your **website or API** | Headers, CSP quality, cookies, CORS reflection, TLS, SPF/DMARC/CAA, copy-paste fixes for Nginx, Cloudflare, Express & Next.js |
+| 🧭 **[envdrift](https://github.com/iliyaghobady403-ops/envdrift)** | Catch **.env drift** before it breaks your deploy | Cross-checks code (8 languages) ↔ `.env.example` ↔ `.env.*` ↔ docker-compose ↔ GitHub Actions · client-bundle secret leaks · test keys in prod · `.env.example` generator |
+| 🔒 **[lockguard](https://github.com/iliyaghobady403-ops/lockguard)** | **Supply-chain review** for dependency changes | Typosquats, hijacked releases, install scripts, git/HTTP sources, dependency confusion, license conflicts · npm / PyPI / Cargo / Go · PR diff mode |
+| ⚡ **[hookshield](https://github.com/iliyaghobady403-ops/hookshield)** | **Sign, replay & attack-test webhooks** locally | Stripe, GitHub, Slack, Shopify, Svix, Twilio · forged/tampered/stale/replayed delivery probe with A+→F grade · "why is my signature invalid?" diagnosis · handler code audit |
 
 ## ⚡ Try them in 30 seconds
 
@@ -27,6 +30,9 @@ Hi 👋 — this is the home of **Abzarino Security Labs**. We build small, shar
 pip install git+https://github.com/iliyaghobady403-ops/mcp-warden.git    && mcp-warden --user-configs
 pip install git+https://github.com/iliyaghobady403-ops/repo-sentinel.git && repo-sentinel . --history
 pip install git+https://github.com/iliyaghobady403-ops/secgrade.git      && secgrade https://your-site.com --fix nginx
+pip install git+https://github.com/iliyaghobady403-ops/envdrift.git      && envdrift .
+pip install git+https://github.com/iliyaghobady403-ops/lockguard.git     && lockguard . --base origin/main
+pip install git+https://github.com/iliyaghobady403-ops/hookshield.git    && hookshield probe stripe http://localhost:3000/webhook
 ~~~
 
 ## 🧭 Principles
@@ -40,4 +46,4 @@ pip install git+https://github.com/iliyaghobady403-ops/secgrade.git      && secg
 
 Found a false negative, a new attack pattern, or want another platform in the fix generators? Issues and PRs are very welcome — every rule ships with a positive and a negative test.
 
-⭐ If these tools save you from a leaked key or a poisoned agent, a star helps others find them.
+⭐ If these tools save you from a leaked key, a poisoned agent, a broken deploy or a forged webhook, a star helps others find them.
