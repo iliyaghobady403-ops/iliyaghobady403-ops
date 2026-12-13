@@ -7,13 +7,33 @@
 <p align="center">
   <img alt="Focus" src="https://img.shields.io/badge/focus-AppSec%20%C2%B7%20DevSecOps%20%C2%B7%20AI%20security-8A2BE2">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
+  <img alt="Live demos" src="https://img.shields.io/badge/live%20demos-3-fbbf24">
+  <a href="https://t.me/qyyur"><img alt="Created by @qyyur" src="https://img.shields.io/badge/created%20by-%40qyyur-26A5E4?logo=telegram&logoColor=white"></a>
   <img alt="SARIF" src="https://img.shields.io/badge/SARIF-2.1.0-blue">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
-Hi 👋 — this is the home of **Abzarino Security Labs**. We build small, sharp, **open-source security tools** that run anywhere Python runs, need no extra packages, never send your code anywhere, and plug straight into **GitHub Code Scanning** via SARIF.
+Hi 👋 — this is the home of **Abzarino Security Labs**. We build small, sharp, **open-source security tools** that run anywhere Python runs, need no extra packages, never send your code anywhere, and plug straight into **GitHub Code Scanning** via SARIF, plus **interactive web studios** for AI-era developer workflows that run 100% in your browser.
 
-## 🚀 Open-source tools
+<p align="center"><b>Created by <a href="https://t.me/qyyur">@qyyur</a></b> · Telegram: <a href="https://t.me/qyyur">t.me/qyyur</a></p>
+
+## 🎛️ Interactive Web Studios & Live Demos
+
+Zero backend, zero upload, open in one click. Each one is also an `npx` CLI.
+
+| Studio | What it does | Live demo |
+|---|---|---|
+| 🔭 **[contextlens](https://github.com/iliyaghobady403-ops/contextlens)** | See **what is eating your AI agent's context window**: treemap of every token in a Claude Code / Codex / OpenAI session, compaction timeline, and **Context Surgery** that finds install logs, lockfiles and repeated reads and writes the ignore rules | [▶ Open](https://iliyaghobady403-ops.github.io/contextlens/) |
+| 🩻 **[patchlens](https://github.com/iliyaghobady403-ops/patchlens)** | **X-ray for huge AI-generated diffs**: clusters a 900-line PR into logical changes, hides formatting-only noise, flags destructive SQL / injection / secrets / skipped tests, exports sub-patches and a review checklist | [▶ Open](https://iliyaghobady403-ops.github.io/patchlens/) |
+| 🧪 **[schemawitness](https://github.com/iliyaghobady403-ops/schemawitness)** | **Prove JSON Schema & OpenAPI breaking changes** with a concrete witness payload per change, plus a strict-mode linter with auto-fix for **OpenAI, Anthropic and Gemini structured outputs** | [▶ Open](https://iliyaghobady403-ops.github.io/schemawitness/) |
+
+~~~bash
+npx github:iliyaghobady403-ops/contextlens analyze session.jsonl
+git diff main | npx github:iliyaghobady403-ops/patchlens analyze - --fail-on high
+npx github:iliyaghobady403-ops/schemawitness diff old.json new.json --fail-on-breaking
+~~~
+
+## 🛡️ CLI Security & DevOps Auditors
 
 | Tool | What it does | Highlights |
 |---|---|---|
@@ -46,4 +66,8 @@ pip install git+https://github.com/iliyaghobady403-ops/hookshield.git    && hook
 
 Found a false negative, a new attack pattern, or want another platform in the fix generators? Issues and PRs are very welcome — every rule ships with a positive and a negative test.
 
-⭐ If these tools save you from a leaked key, a poisoned agent, a broken deploy or a forged webhook, a star helps others find them.
+---
+
+<p align="center">All 9 tools are created by <b><a href="https://t.me/qyyur">@qyyur</a></b> (<a href="https://t.me/qyyur">https://t.me/qyyur</a>).</p>
+
+⭐ If these tools save you from a leaked key, a poisoned agent, a broken deploy or a forged webhook, or an hour of reviewing an AI diff, a star helps others find them.
