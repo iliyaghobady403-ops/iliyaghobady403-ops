@@ -2,11 +2,33 @@
   <img src="assets/banner.svg" alt="Abzarino Security Labs — open-source developer, AI, mobile PWA, VPN and security tooling" width="100%">
 </p>
 
+## 🚀 Flagship Project — [AgentCockpit](https://github.com/iliyaghobady403-ops/agentcockpit)
+
+<p align="center">
+  <a href="https://iliyaghobady403-ops.github.io/agentcockpit/"><img src="https://raw.githubusercontent.com/iliyaghobady403-ops/agentcockpit/main/docs/screenshots/mission-control.png" alt="AgentCockpit — mission control for AI coding agents" width="100%"></a>
+</p>
+
+**Mission control for AI coding agents.** See every agent, every token, every dollar — live. Roll back any agent mess in one click. Audit every MCP server you run. Works with **Claude Code, Codex CLI, Cursor, Aider &amp; Ollama** — local-first, zero runtime dependencies.
+
+- 💸 **Live cost &amp; token telemetry** per agent and model, budget caps and burn-rate alerts
+- 🔁 **Runaway-loop &amp; context-saturation detector** — catches the "run tests → fail → retry" spiral
+- ⏪ **Non-destructive Git time-travel** — snapshots incl. untracked files, one-click rollback with automatic safety checkpoint
+- 🛡️ **MCP Security &amp; Context Firewall** — 20 rules, A+→F grade, remediated config
+
+<p align="center">
+  <a href="https://iliyaghobady403-ops.github.io/agentcockpit/"><img alt="Live demo" src="https://img.shields.io/badge/%E2%96%B6%20live%20demo-open%20the%20cockpit-34d399?style=for-the-badge"></a>
+  <a href="https://github.com/iliyaghobady403-ops/agentcockpit"><img alt="GitHub repo" src="https://img.shields.io/badge/github-agentcockpit-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/iliyaghobady403-ops/agentcockpit/releases/tag/v1.0.0"><img alt="Release" src="https://img.shields.io/badge/release-v1.0.0-22d3ee?style=for-the-badge"></a>
+</p>
+
+---
+
+
 <h3 align="center">Open-source developer studios, AI agent skills, offline mobile PWAs, VPN auditors &amp; zero-dependency security tools 🛡️</h3>
 
 <p align="center">
-  <img alt="Tools" src="https://img.shields.io/badge/open--source%20tools-15-8A2BE2">
-  <img alt="Live demos" src="https://img.shields.io/badge/live%20demos-9-fbbf24">
+  <img alt="Tools" src="https://img.shields.io/badge/open--source%20tools-16-8A2BE2">
+  <img alt="Live demos" src="https://img.shields.io/badge/live%20demos-10-fbbf24">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
   <a href="https://t.me/qyyur"><img alt="Created by @qyyur" src="https://img.shields.io/badge/created%20by-%40qyyur-26A5E4?logo=telegram&logoColor=white"></a>
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
